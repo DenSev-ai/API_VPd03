@@ -1,0 +1,52 @@
+{
+    "city": "Москва",
+    "lat": 55.7592,
+    "lon": 37.6191,
+    "fetched_at": "2026-12-28T13:20:12+00:00",
+    "weather": {
+        "coord": {
+            "lon": 37.6191,
+            "lat": 55.7592
+        },
+        "weather": [
+            {
+                "id": 804,
+                "main": "Clouds",
+                "description": "пасмурно",
+                "icon": "04n"
+            }
+        ],
+        "base": "stations",
+        "main": {
+            "temp": -1.29,
+            "feels_like": -4.27,
+            "temp_min": -1.74,
+            "temp_max": -1.28,
+            "pressure": 1012,
+            "humidity": 55,
+            "sea_level": 1012,
+            "grnd_level": 993
+        },
+        "visibility": 10000,
+        "wind": {
+            "speed": 2.25,
+            "deg": 143,
+            "gust": 5.21
+        },
+        "clouds": {
+            "all": 100
+        },
+        "dt": 1798463583,
+        "sys": {
+            "type": 2,
+            "id": 2095214,
+            "country": "RU",
+            "sunrise": 1798437574,
+            "sunset": 1798462923
+        },
+        "timezone": 10800,
+        "id": 524901,
+        "name": "Москва",
+        "cod": 200
+    }
+}
